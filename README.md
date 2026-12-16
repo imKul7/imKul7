@@ -1,42 +1,119 @@
-<div align="center">
-  <h1>Dwi Raffikul Rahman</h1>
-  <a href="https://portofoliokul.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=580&height=36&lines=Full-Stack+Web+%26+Mobile+Developer;Laravel+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Flutter;Building+practical%2C+maintainable+software" alt="Typing SVG" />
-  </a>
-</div>
+<p align="center">
+  <img src="./assets/hero-banner.svg" alt="Dwi Raffikul Rahman — Software Engineer" width="100%" />
+</p>
 
 <p align="center">
-  <a href="https://portofoliokul.vercel.app">Portfolio</a>
-  &nbsp;&bull;&nbsp;
-  <a href="mailto:raffikuldwi@gmail.com">Email</a>
+  <a href="https://portofoliokul.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=10B981&center=true&vCenter=true&width=620&height=32&lines=Full-Stack+Web+%26+Mobile+Engineer;Laravel+12+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Flutter;Shipping+clean%2C+secure%2C+production-ready+systems" alt="Role Typing Animation" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://portofoliokul.vercel.app">
+    <img src="https://img.shields.io/badge/PORTFOLIO-portofoliokul.vercel.app-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
+  </a>
+  <a href="mailto:raffikuldwi@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-raffikuldwi%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0D1117" alt="Email" />
+  </a>
+  <a href="https://github.com/imKul7?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-1E293B?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Repositories" />
+  </a>
 </p>
 
 ---
 
-## Featured Projects
+### Engineering Focus
 
-| Project | Description | Stack | Link |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Full-Stack Web</strong><br/><br/>
+      Building responsive web platforms, REST APIs, and multi-tenant workflows with <code>Laravel 12</code>, <code>React</code>, <code>TypeScript</code>, and <code>Tailwind CSS</code>.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Mobile Engineering</strong><br/><br/>
+      Developing cross-platform mobile apps in <code>Flutter</code> &amp; <code>Dart</code> with location-based services (LBS/geofencing) and <code>Firebase</code>.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Security &amp; Systems</strong><br/><br/>
+      Designing access control, tenant isolation, audit trails, and applied cryptography (<code>AES-256-GCM</code>, <code>Argon2id</code>) for real-world reliability.
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tech Stack
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Backend &amp; Data</strong><br/><br/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,py,mysql,sqlite,firebase&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,py,mysql,sqlite,firebase&theme=light" />
+        <img src="https://skillicons.dev/icons?i=php,laravel,py,mysql,sqlite,firebase&theme=dark" alt="Backend Stack" />
+      </picture><br/>
+      <sub><code>PHP</code> · <code>Laravel 12</code> · <code>Python</code> · <code>MySQL</code> · <code>SQLite</code> · <code>Firebase</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Frontend</strong><br/><br/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,html,css&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,html,css&theme=light" />
+        <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,html,css&theme=dark" alt="Frontend Stack" />
+      </picture><br/>
+      <sub><code>TypeScript</code> · <code>JavaScript</code> · <code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Mobile</strong><br/><br/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=light" />
+        <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" alt="Mobile Stack" />
+      </picture><br/>
+      <sub><code>Flutter</code> · <code>Dart</code> · <code>Android Studio</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Tools &amp; Deployment</strong><br/><br/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode&theme=light" />
+        <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode&theme=dark" alt="Tools Stack" />
+      </picture><br/>
+      <sub><code>Git</code> · <code>GitHub Actions</code> · <code>Docker</code> · <code>Vercel</code> · <code>VS Code</code></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Selected Projects
+
+| Project | Overview | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **[SchoolSafe](https://github.com/imKul7/schoolsafe)** | Multi-tenant student pickup security platform with gate face verification and activity audit trails. | Laravel, PHP, TypeScript | [Live Demo](https://imkul7.github.io/schoolsafe/) |
-| **[NADI HRIS](https://github.com/imKul7/nadi-hris-flutter)** | Mobile HRIS and workforce attendance app featuring LBS geofencing and HR approval workflows. | Flutter, Dart, Firebase | [Repository](https://github.com/imKul7/nadi-hris-flutter) |
-| **[INVENTRA](https://github.com/imKul7/inventra-fullstack)** | Full-stack inventory management system with stock validation and PDF/Excel reporting. | React, Vite, Laravel 12 | [Live Demo](https://inventra-fullstack.vercel.app) |
-| **[PANITIA HUB RT 03](https://github.com/imKul7/panitia-hub-rt03)** | Community event portal and committee workspace for coordinating RT 03 Independence Day activities. | Laravel 12, Tailwind CSS, Vite | [Repository](https://github.com/imKul7/panitia-hub-rt03) |
-| **[Brankas Digital](https://github.com/imKul7/Brankas-Digital-Kelompok-5)** | Encrypted local document vault built with AES-256-GCM and Argon2id key derivation. | Python, Cryptography | [Repository](https://github.com/imKul7/Brankas-Digital-Kelompok-5) |
-| **[StudyFlow](https://github.com/imKul7/Study_Flow)** | Full-stack study task tracking and monitoring platform with calendar and focus sessions. | TypeScript, React, Laravel | [Repository](https://github.com/imKul7/Study_Flow) |
-| **[EduGate](https://github.com/imKul7/edugate)** | Integrated university admission portal designed with Service-Oriented Architecture (SOA). | JavaScript, SOA | [Live Demo](https://imkul7.github.io/edugate/) |
+| **[SchoolSafe](https://github.com/imKul7/schoolsafe)** | Multi-tenant student pickup security platform with gate face verification and audit trails. | `Laravel` `TypeScript` | [Live Demo](https://imkul7.github.io/schoolsafe/) |
+| **[NADI HRIS](https://github.com/imKul7/nadi-hris-flutter)** | Mobile HRIS & workforce attendance app with LBS geofencing and approval workflows. | `Flutter` `Dart` `Firebase` | [Repository](https://github.com/imKul7/nadi-hris-flutter) |
+| **[INVENTRA](https://github.com/imKul7/inventra-fullstack)** | Full-stack inventory management system with stock validation and PDF/Excel export. | `React` `Vite` `Laravel 12` | [Live Demo](https://inventra-fullstack.vercel.app) |
+| **[PANITIA HUB RT 03](https://github.com/imKul7/panitia-hub-rt03)** | Community event portal and committee workspace for coordinating RT 03 celebrations. | `Laravel 12` `Tailwind` | [Repository](https://github.com/imKul7/panitia-hub-rt03) |
+| **[Brankas Digital](https://github.com/imKul7/Brankas-Digital-Kelompok-5)** | Encrypted local document vault using AES-256-GCM and Argon2id key derivation. | `Python` `Cryptography` | [Repository](https://github.com/imKul7/Brankas-Digital-Kelompok-5) |
+| **[StudyFlow](https://github.com/imKul7/Study_Flow)** | Full-stack study task tracker with calendar scheduling, focus sessions, and analytics. | `TypeScript` `React` `Laravel` | [Repository](https://github.com/imKul7/Study_Flow) |
+| **[EduGate](https://github.com/imKul7/edugate)** | Integrated university admission portal built with Service-Oriented Architecture (SOA). | `JavaScript` `SOA` | [Live Demo](https://imkul7.github.io/edugate/) |
 
 ---
 
-## Core Stack
+### GitHub Analytics
 
-- **Backend:** PHP, Laravel, REST API, MySQL, Firebase
-- **Frontend:** TypeScript, JavaScript, React, Vite, Tailwind CSS
-- **Mobile:** Flutter, Dart
-- **Tools & Other:** Python, Git, Docker, Vercel
+<p align="center">
+  <img src="./assets/stats-card.svg" alt="Engineering Snapshot" width="49%" />
+  <img src="./assets/languages-card.svg" alt="Language Breakdown" width="49%" />
+</p>
 
 ---
 
-## Contribution Activity
+### Contribution Activity
 
 <p align="center">
   <picture>
