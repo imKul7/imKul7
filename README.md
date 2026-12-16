@@ -1,0 +1,28 @@
+# Dwi Raffikul Rahman
+
+Full-stack web and mobile developer focused on building practical applications with **Laravel**, **React / TypeScript**, **Flutter**, and **Python**.
+
+- Portfolio: [portofoliokul.vercel.app](https://portofoliokul.vercel.app)
+
+---
+
+## Featured Projects
+
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **[SchoolSafe](https://github.com/imKul7/schoolsafe)** | Multi-tenant student pickup security platform with gate face verification and activity audit trails. | Laravel, PHP, TypeScript | [Repository](https://github.com/imKul7/schoolsafe) |
+| **[NADI HRIS](https://github.com/imKul7/nadi-hris-flutter)** | Mobile HRIS and workforce attendance app featuring LBS geofencing and HR approval workflows. | Flutter, Dart, Firebase | [Repository](https://github.com/imKul7/nadi-hris-flutter) |
+| **[INVENTRA](https://github.com/imKul7/inventra-fullstack)** | Full-stack inventory management system with stock validation and PDF/Excel reporting. | React, Vite, Laravel 12 | [Live Demo](https://inventra-fullstack.vercel.app) |
+| **[PANITIA HUB RT 03](https://github.com/imKul7/panitia-hub-rt03)** | Community event portal and committee workspace for coordinating RT 03 Independence Day activities. | Laravel 12, Tailwind CSS, Vite | [Repository](https://github.com/imKul7/panitia-hub-rt03) |
+| **[Brankas Digital](https://github.com/imKul7/Brankas-Digital-Kelompok-5)** | Encrypted local document vault built with AES-256-GCM and Argon2id key derivation. | Python, Cryptography | [Repository](https://github.com/imKul7/Brankas-Digital-Kelompok-5) |
+| **[StudyFlow](https://github.com/imKul7/Study_Flow)** | Full-stack study task tracking and monitoring platform. | TypeScript, React, Laravel | [Repository](https://github.com/imKul7/Study_Flow) |
+| **[EduGate](https://github.com/imKul7/edugate)** | Integrated university admission portal designed with Service-Oriented Architecture (SOA). | JavaScript, SOA | [Repository](https://github.com/imKul7/edugate) |
+
+---
+
+## Core Stack
+
+- **Backend:** PHP, Laravel, REST API, MySQL, Firebase
+- **Frontend:** TypeScript, JavaScript, React, Vite, Tailwind CSS
+- **Mobile:** Flutter, Dart
+- **Tools & Other:** Python, Git, Docker, Vercel
