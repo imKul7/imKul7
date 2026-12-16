@@ -1,8 +1,13 @@
-# Dwi Raffikul Rahman
+<div align="center">
+  <h1>Dwi Raffikul Rahman</h1>
+  <a href="https://portofoliokul.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=580&height=36&lines=Full-Stack+Web+%26+Mobile+Developer;Laravel+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Flutter;Building+practical%2C+maintainable+software" alt="Typing SVG" />
+  </a>
+</div>
 
-Full-stack web and mobile developer focused on building practical applications with **Laravel**, **React / TypeScript**, **Flutter**, and **Python**.
-
-- Portfolio: [portofoliokul.vercel.app](https://portofoliokul.vercel.app)
+<p align="center">
+  <a href="https://portofoliokul.vercel.app">Portfolio</a>
+</p>
 
 ---
 
@@ -26,3 +31,15 @@ Full-stack web and mobile developer focused on building practical applications w
 - **Frontend:** TypeScript, JavaScript, React, Vite, Tailwind CSS
 - **Mobile:** Flutter, Dart
 - **Tools & Other:** Python, Git, Docker, Vercel
+
+---
+
+## Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imKul7/imKul7/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imKul7/imKul7/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/imKul7/imKul7/output/pacman-contribution-graph.svg" />
+  </picture>
+</p>
