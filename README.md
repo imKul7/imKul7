@@ -28,7 +28,7 @@
   <tr>
     <td width="33%" valign="top">
       <strong>Full-Stack Web</strong><br/><br/>
-      Building responsive web platforms, REST APIs, and multi-tenant workflows with <code>Laravel 12</code>, <code>React</code>, <code>TypeScript</code>, and <code>Tailwind CSS</code>.
+      Building responsive web platforms, interactive editors, REST APIs, and multi-tenant workflows with <code>Laravel 12</code>, <code>React</code>, <code>TypeScript</code>, and <code>Tailwind CSS</code>.
     </td>
     <td width="33%" valign="top">
       <strong>Mobile Engineering</strong><br/><br/>
@@ -50,11 +50,11 @@
     <td width="50%" valign="top">
       <strong>Backend &amp; Data</strong><br/><br/>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,py,mysql,sqlite,firebase&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,py,mysql,sqlite,firebase&theme=light" />
-        <img src="https://skillicons.dev/icons?i=php,laravel,py,mysql,sqlite,firebase&theme=dark" alt="Backend Stack" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,py,mysql,sqlite,firebase,supabase&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,py,mysql,sqlite,firebase,supabase&theme=light" />
+        <img src="https://skillicons.dev/icons?i=php,laravel,py,mysql,sqlite,firebase,supabase&theme=dark" alt="Backend Stack" />
       </picture><br/>
-      <sub><code>PHP</code> · <code>Laravel 12</code> · <code>Python</code> · <code>MySQL</code> · <code>SQLite</code> · <code>Firebase</code></sub>
+      <sub><code>PHP</code> · <code>Laravel 12</code> · <code>Python</code> · <code>MySQL</code> · <code>SQLite</code> · <code>Firebase</code> · <code>Supabase</code></sub>
     </td>
     <td width="50%" valign="top">
       <strong>Frontend</strong><br/><br/>
@@ -90,12 +90,22 @@
 
 ---
 
+### Flagship Spotlight
+
+> **[Kulio — Studio CV &amp; Surat Resmi A4 Indonesia](https://github.com/imKul7/kulio)**
+>
+> Print-ready A4 CV and Indonesian formal letter studio featuring a resizable split-screen editor, live document preview with page-break guides, Undo/Redo, multi-tab JSON backup workspace, interactive pull-cord View Transitions theme toggle, and subtle Web Audio UI feedback.
+>
+> `React 19` · `TypeScript` · `Vite` · `Tailwind CSS v4` · `Framer Motion` · `Supabase`
+
+---
+
 ### Selected Projects
 
 | Project | Overview | Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **[SchoolSafe](https://github.com/imKul7/schoolsafe)** | Multi-tenant student pickup security platform with gate face verification and audit trails. | `Laravel` `TypeScript` | [Live Demo](https://imkul7.github.io/schoolsafe/) |
-| **[NADI HRIS](https://github.com/imKul7/nadi-hris-flutter)** | Mobile HRIS & workforce attendance app with LBS geofencing and approval workflows. | `Flutter` `Dart` `Firebase` | [Repository](https://github.com/imKul7/nadi-hris-flutter) |
+| **[NADI HRIS](https://github.com/imKul7/nadi-hris-flutter)** | Mobile HRIS &amp; workforce attendance app with LBS geofencing and approval workflows. | `Flutter` `Dart` `Firebase` | [Repository](https://github.com/imKul7/nadi-hris-flutter) |
 | **[INVENTRA](https://github.com/imKul7/inventra-fullstack)** | Full-stack inventory management system with stock validation and PDF/Excel export. | `React` `Vite` `Laravel 12` | [Live Demo](https://inventra-fullstack.vercel.app) |
 | **[PANITIA HUB RT 03](https://github.com/imKul7/panitia-hub-rt03)** | Community event portal and committee workspace for coordinating RT 03 celebrations. | `Laravel 12` `Tailwind` | [Repository](https://github.com/imKul7/panitia-hub-rt03) |
 | **[Brankas Digital](https://github.com/imKul7/Brankas-Digital-Kelompok-5)** | Encrypted local document vault using AES-256-GCM and Argon2id key derivation. | `Python` `Cryptography` | [Repository](https://github.com/imKul7/Brankas-Digital-Kelompok-5) |
