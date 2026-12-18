@@ -92,7 +92,7 @@
 
 ### Flagship Spotlight
 
-> **[Kulio — Studio CV &amp; Surat Resmi A4 Indonesia](https://github.com/imKul7/kulio)**
+> **[Kulio — Studio CV &amp; Surat Resmi A4 Indonesia](https://kulio.my.id/)**
 >
 > Print-ready A4 CV and Indonesian formal letter studio featuring a resizable split-screen editor, live document preview with page-break guides, Undo/Redo, multi-tab JSON backup workspace, interactive pull-cord View Transitions theme toggle, and subtle Web Audio UI feedback.
 >
