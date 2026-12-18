@@ -15,10 +15,10 @@
   <g clip-path="url(#barClip)">
     <rect x="20" y="66" width="137" height="10" fill="#4F5D95"/>
     <rect x="157" y="66" width="97" height="10" fill="#3178c6"/>
-    <rect x="254" y="66" width="84" height="10" fill="#f1e05a"/>
-    <rect x="338" y="66" width="43" height="10" fill="#663399"/>
-    <rect x="381" y="66" width="25" height="10" fill="#f7523f"/>
-    <rect x="406" y="66" width="14" height="10" fill="#00B4AB"/>
+    <rect x="254" y="66" width="85" height="10" fill="#f1e05a"/>
+    <rect x="339" y="66" width="43" height="10" fill="#663399"/>
+    <rect x="382" y="66" width="25" height="10" fill="#f7523f"/>
+    <rect x="407" y="66" width="13" height="10" fill="#00B4AB"/>
   </g>
 
   <circle cx="29" cy="100" r="4.5" fill="#4F5D95"/>
@@ -26,13 +26,13 @@
   <text x="210" y="104" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">34.2%</text>
   <circle cx="233" cy="100" r="4.5" fill="#3178c6"/>
   <text x="244" y="104" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
-  <text x="414" y="104" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">24.4%</text>
+  <text x="414" y="104" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">24.3%</text>
   <circle cx="29" cy="128" r="4.5" fill="#f1e05a"/>
   <text x="40" y="132" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
-  <text x="210" y="132" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">21.0%</text>
+  <text x="210" y="132" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">21.2%</text>
   <circle cx="233" cy="128" r="4.5" fill="#663399"/>
   <text x="244" y="132" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" font-weight="600">CSS</text>
-  <text x="414" y="132" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">10.8%</text>
+  <text x="414" y="132" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">10.7%</text>
   <circle cx="29" cy="156" r="4.5" fill="#f7523f"/>
   <text x="40" y="160" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" font-weight="600">Blade</text>
   <text x="210" y="160" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">6.3%</text>
@@ -40,5 +40,5 @@
   <text x="244" y="160" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" font-weight="600">Dart</text>
   <text x="414" y="160" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">3.3%</text>
 
-  <text x="24" y="194" fill="#64748B" font-family="Consolas, monospace" font-size="10.5">Computed from GitHub API • 2026-12-17</text>
+  <text x="24" y="194" fill="#64748B" font-family="Consolas, monospace" font-size="10.5">Computed from GitHub API • 2026-12-18</text>
 </svg>
