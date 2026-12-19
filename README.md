@@ -96,6 +96,8 @@
 >
 > Print-ready A4 CV and Indonesian formal letter studio featuring a resizable split-screen editor, live document preview with page-break guides, Undo/Redo, multi-tab JSON backup workspace, interactive pull-cord View Transitions theme toggle, and subtle Web Audio UI feedback.
 >
+> Free examples in Indonesian · [CV lulusan SMK](https://kulio.my.id/panduan/contoh-cv-lulusan-smk/) · [Surat permohonan magang](https://kulio.my.id/panduan/contoh-surat-permohonan-magang/)
+>
 > `React 19` · `TypeScript` · `Vite` · `Tailwind CSS v4` · `Framer Motion` · `Supabase`
 
 ---
